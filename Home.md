@@ -1,4 +1,4 @@
-This is a project I wrote for myself to facilitate migrating a good number of tests to JUnit 5 syntax. Feel free to use it/enhance it/etc if you find it useful.
+This is a project I wrote for myself to [facilitate migrating a good number of tests to JUnit 5 syntax](https://www.selikoff.net/?p=7915&preview=true). Feel free to use it/enhance it/etc if you find it useful.
 
 # Pre-reqs
 Before starting out, the program assumes you have:

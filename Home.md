@@ -12,4 +12,4 @@ Pass the absolute path of the directory containing your tests (ex /my/dir/src/te
 This program updates every class and reformats your code. This is a side effect of using [Java Parser](https://github.com/javaparser/javaparser). If you have a standard coding format, you can always reapply it after running. Regardless, make sure to commit your code before running the program so this commit only has the refactoring to JUnit 5.
 
 # Other notes
-* The program can be run multiple times. That way you can rollback the classes that require manual intervention and commit the others. Then later when you re-run, it will only update the changed classes.
+* The program can be run multiple times. That way you can rollback the classes that require manual intervention and commit the others. Then later when you re-run, it will only update the remaining classes.

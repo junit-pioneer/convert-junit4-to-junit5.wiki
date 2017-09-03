@@ -7,8 +7,10 @@ Before starting out, the program assumes you have:
 
 # Running the program
 Pass the absolute path of the directory containing your tests (ex /my/dir/src/test/java) when running class jb.Updater. The program outputs the name of each file as it goes through them. It runs quickly. Under a few seconds for two thousand files.
-Then make manual edits at end (or rollback those test classes and deal with them later). In particular:
-1. Manually convert any parameterized tests
+Then make manual edits at end (or rollback those test classes and deal with them later). In particular the following will not compile after running the program and require manually migration.
+1. Parameterized tests
+1. Tests that use expected parameter
+1. Tests that use timeout parameter
 
 
 # Side effects
